@@ -1,8 +1,8 @@
 # Hi, I'm Shubham Sharma 👋
 
-**Full Stack .NET Developer / Backend Engineer (SDE-2)** · Bengaluru, India
+**Full Stack Software Developer (SDE-2)** · Bengaluru, India
 
-I have 4+ years of experience building scalable **C#, .NET Core and ASP.NET Core Web API** microservices and REST APIs for an enterprise device-management (MDM) SaaS platform. My work is mostly backend: event-driven systems with **Apache Kafka**, **SQL Server**, **MongoDB** and **Redis**, plus **Angular/TypeScript** front ends. I also work on certificate-based authentication, API security and performance tuning.
+I'm a Full-Stack Software Engineer (SDE-2) with a strong backend focus and 4+ years of experience building scalable **C#, .NET Core and ASP.NET Core Web API** microservices and REST APIs for an enterprise device-management (MDM) SaaS platform. My work covers event-driven systems with **Apache Kafka**, **SQL Server**, **MongoDB** and **Redis**, plus **Angular/TypeScript** front ends. I also work on certificate-based authentication, API security and performance tuning.
 
 ### 🚀 Featured project: [AuthService](https://github.com/Shubham6261/AuthService)
 An authentication and authorization microservice in **.NET 10 / ASP.NET Core**:
