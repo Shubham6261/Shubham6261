@@ -1,24 +1,24 @@
 # Hi, I'm Shubham Sharma 👋
 
-**Full Stack .NET Software Engineer (SDE-2) at 42Gears** · Bengaluru, India
+**Full Stack .NET Developer / Backend Engineer (SDE-2)** · Bengaluru, India
 
-I've spent 4+ years building scalable **C#/.NET Core microservices** and **RESTful APIs** for **SureMDM**, an enterprise MDM platform that manages 100,000+ devices. My work is mostly backend: **Apache Kafka** event-driven systems, **SQL Server**, **MongoDB** and **Redis**. I also build **Angular/TypeScript** front ends. On the security side I work with **PKI and certificate-based authentication**, rate limiting and CAPTCHA.
+I have 4+ years of experience building scalable **C#, .NET Core and ASP.NET Core Web API** microservices and REST APIs for an enterprise device-management (MDM) SaaS platform. My work is mostly backend: event-driven systems with **Apache Kafka**, **SQL Server**, **MongoDB** and **Redis**, plus **Angular/TypeScript** front ends. I also work on certificate-based authentication, API security and performance tuning.
+
+### 🚀 Featured project: [AuthService](https://github.com/Shubham6261/AuthService)
+An authentication and authorization microservice in **.NET 10 / ASP.NET Core**:
+- JWT access tokens, rotating refresh tokens, **OAuth 2.0** (Google/GitHub sign-in, client credentials), **MFA** and **RBAC**
+- **Clean Architecture**, EF Core + SQL Server, MongoDB audit logs, Redis token revocation
+- **Transactional outbox** with a background worker and retries for emails and audit events
+- **3.4x faster token validation**, measured with BenchmarkDotNet
+- **279 xUnit tests**, 94% line coverage, CI with GitHub Actions and Docker
 
 ### 🛠️ Tech stack
-- **Languages:** C#, .NET 8 / .NET 10, TypeScript, JavaScript, SQL (T-SQL)
-- **Backend:** ASP.NET Core Web API, ASP.NET MVC, Microservices, REST APIs, LINQ, Dependency Injection, Async/Await, Multithreading
-- **Messaging & data:** Apache Kafka, SQL Server (stored procedures, query optimization), MongoDB, Redis, AWS S3
-- **Platform:** Docker, Kubernetes, GitLab CI/CD, AWS, Azure, Grafana & Loki
-- **Security:** PKI / Certificate Authority, X.509, BouncyCastle, Microsoft Entra ID, certificate-based authentication
+- **Languages:** C#, TypeScript, JavaScript, SQL (T-SQL)
+- **Backend:** .NET 8 / .NET 10, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core, LINQ, Dependency Injection, Async/Await
+- **Messaging & data:** Apache Kafka, Microservices, REST APIs, SQL Server, MongoDB, Redis
+- **Security:** JWT, OAuth 2.0, MFA, PKI / X.509, Microsoft Entra ID
+- **Tools:** Docker, Git, xUnit, Azure, AWS
 - **Front end:** Angular, TypeScript
 
-### 🚀 What I've built at work
-The code for these is private (42Gears).
-- **SureMDM CA:** an in-house Certificate Authority that issues a Root CA, customer intermediate CAs and per-device X.509 certificates, with automated renewal and wildcard support. It powers certificate-based authentication for Entra ID sign-in and Wi-Fi.
-- **SureMDM AppStore (iOS/macOS):** remote install, update and uninstall for VPP, App Store, .ipa, .pkg and .dmg apps. Packages are stored in AWS S3 behind pre-signed URLs.
-- **Shared Device Mode (iOS/iPadOS):** several users share one iPhone or iPad. Rules on user and device properties assign each user's profile, and the device locks into Single App Mode on logout.
-- **Samsung Knox integration:** the Knox feature set for Android, with token-based authentication.
-- **Redis caching** that cut CPU usage by 60%, and a JavaScript-to-Angular modernization that improved UI responsiveness by 40%.
-
 ### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/shubham-sharma-36a617209) · [LeetCode](https://leetcode.com/u/shubham6261/) · [Website](https://shubhamserver.in)
+[LinkedIn](https://www.linkedin.com/in/shubham-sharma-36a617209)
